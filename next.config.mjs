@@ -1,4 +1,12 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {};
+const nextConfig = {
+  // Static export
+  output: 'export',
 
-export default nextConfig;
+  // Rasmlar uchun
+  images: {
+    unoptimized: true,
+  },
+}
+
+export default nextConfig

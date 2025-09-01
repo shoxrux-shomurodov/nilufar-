@@ -1,0 +1,43 @@
+.heart {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  border: 2px solid red;
+  border-radius: 50% 50% 0 0;
+  transform: rotate(-45deg);
+  animation: float 8s linear infinite;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  border: 2px solid red;
+  border-radius: 50%;
+}
+
+.heart::before {
+  top: -15px;
+  left: 0;
+}
+
+.heart::after {
+  left: 15px;
+  top: 0;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(100vh) rotate(-45deg);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-10vh) rotate(-45deg);
+    opacity: 0;
+  }
+}
